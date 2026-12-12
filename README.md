@@ -6,8 +6,9 @@ I’m especially interested in what happens when a build job moves into a virtua
 
 ## Selected work
 
-- **[Keeping agent settings intact on Linux runners](https://github.com/step-security/gha-runner-job-hooks/pull/13)** · I fixed a bug that caused a runner to lose configuration settings between jobs. The merged change updates only the fields that belong to the current job.
-- **[Runtime security inside Kata and Nitro runner pods](https://www.stepsecurity.io/blog/harden-runner-brings-runtime-security-inside-kata-and-nitro-runner-pods)** · I wrote about how to monitor a build job when it runs inside a virtual machine.
+**[Shirudo · Tracking down a macOS bug in the license checker](https://github.com/shirudo-dev/shirudo/issues/528)**
+
+I traced five failing tests to a `realpath` option that macOS doesn't support and reported the bug with steps to reproduce it. With a local patch, all 18 tests passed on both macOS and emulated Ubuntu, including eight new regression cases.
 
 ## Research interests
 
