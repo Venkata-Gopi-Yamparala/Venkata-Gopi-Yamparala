@@ -10,6 +10,10 @@ I’m especially interested in what happens when a build job moves into a virtua
 
 I traced five failing tests to a `realpath` option that macOS doesn't support and reported the bug with steps to reproduce it. With a local patch, all 18 tests passed on both macOS and emulated Ubuntu, including eight new regression cases.
 
+**[busfactor · Open-source dependency risk CLI](https://github.com/Yamparala-Venkata-Gopi/busfactor)**
+
+I built busfactor to examine dependency maintenance risk and software supply chain threat signals. The source and engineering notes are public.
+
 ## Research interests
 
 When a network connection fails, how can we tell whether a security policy blocked it or the service was unavailable? I’m exploring how observations from both ends of a connection can help answer that question.
